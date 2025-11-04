@@ -19,7 +19,7 @@ export function Course3Page({ onNavigate }: Course3PageProps) {
     instructor: 'Mr. Kunal Sharma',
     duration: '7 days',
     level: 'Beginner' as const,
-    price: 5999,
+    // price: 5999,
     image: 'https://github.com/STEMway/website/blob/main/4.png?raw=true',
     category: 'Programming',
     rating: 4.9,
@@ -218,7 +218,7 @@ export function Course3Page({ onNavigate }: Course3PageProps) {
               </div>
 
               {/* Age Group Note */}
-              <div className="bg-gradient-to-r from-purple-50 to-blue-50 border-l-4 border-purple-400 rounded-lg p-4 mb-6">
+              {/* <div className="bg-gradient-to-r from-purple-50 to-blue-50 border-l-4 border-purple-400 rounded-lg p-4 mb-6">
                 <div className="flex items-start space-x-3">
                   <AlertCircle className="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" />
                   <div>
@@ -229,16 +229,16 @@ export function Course3Page({ onNavigate }: Course3PageProps) {
                     </p>
                   </div>
                 </div>
-              </div>
+              </div> */}
 
               {/* Pricing */}
               <Card className="bg-gradient-to-br from-purple-50 to-blue-50 border-2 border-purple-200 mb-6">
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <div>
-                      <p className="text-sm text-gray-600 mb-1">Course Fee</p>
+                      {/* <p className="text-sm text-gray-600 mb-1">Course Fee</p> */}
                       <div className="flex items-center space-x-3">
-                        <span className="text-3xl font-bold text-primary">₹{course.price}</span>
+                        {/* <span className="text-3xl font-bold text-primary">₹{course.price}</span> */}
                       </div>
                     </div>
                   </div>

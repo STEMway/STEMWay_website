@@ -107,17 +107,17 @@ export function AboutPage() {
                   sensors, and code — one spark (and maybe one burnt resistor 😅) at a time.
 
 
-                  We like to call it “*Reversing Innovative Education” — because instead of
+                  We like to call it "<b>Reversing Innovative Education” — because instead of
                   handing you readymade answers, we take you back to the roots. We want you
                   to break things, rebuild them, understand how they work, and make something
-                  even cooler out of it. You’re not just assembling kits — you’re *creating innovation from scratch.
+                  even cooler out of it. You’re not just assembling kits — you’re creating innovation from scratch</b>".
 
 
                 </p>
                 <p>
                  At STEMWay, we live by one core belief: <b>learning happens by doing</b> — build,
                  test, fail, repeat. Forget separating Robotics, Electronics, and STEM — we’ve
-                 mashed them into one crazy, powerful idea we call *RE-STEM*. It’s all connected,
+                 mashed them into one crazy, powerful idea we call <b>RE-STEM</b>. It’s all connected,
                  and when you start seeing the links, tech becomes magic.
                  We don’t just sell kits. We build an entire ecosystem — a playground for thinkers,
                  makers, and dreamers. We’ll hand you the tools, the know-how, and the spark — the
@@ -125,8 +125,8 @@ export function AboutPage() {
                  Whether it’s through schools, direct learners, or community collaborations — we’re all about making
                  future-ready skills accessible for everyone. AI, automation, robotics — the future’s already here,
                  and we’re making sure you’re ready to build it.
-                 At the end of the day, we’re not just teaching STEM — we’re raising a generation of fearless
-                 creators who’ll build, break, and rebuild the world around them.
+                 At the end of the day, we’re not just teaching STEM — <b>we’re raising a generation of fearless
+                 creators who’ll build, break, and rebuild the world around them.</b>
 
 
                 </p>
@@ -302,7 +302,7 @@ export function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              Meet Our Team
+              Meet Our Creators
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               Our diverse team of educators, engineers, and innovators is passionate 

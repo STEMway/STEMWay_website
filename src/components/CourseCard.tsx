@@ -43,8 +43,6 @@ export function CourseCard({ course, index = 0, onNavigate }: CourseCardProps) {
     }
   };
 
-  const discount = course.originalPrice ? Math.round(((course.originalPrice - course.price) / course.originalPrice) * 100) : 0;
-
   const handleCardClick = () => {
     if (onNavigate) {
       onNavigate(`course-${course.id}`);
@@ -88,11 +86,6 @@ export function CourseCard({ course, index = 0, onNavigate }: CourseCardProps) {
             {course.isFeatured && (
               <Badge className="bg-blue-500 text-white border-blue-600">
                 ⭐ Featured
-              </Badge>
-            )}
-            {discount > 0 && (
-              <Badge className="bg-red-500 text-white border-red-600">
-                {discount}% OFF
               </Badge>
             )}
           </div>
@@ -154,14 +147,8 @@ export function CourseCard({ course, index = 0, onNavigate }: CourseCardProps) {
             </div>
           </div>
           
-          {/* Price and CTA */}
-          <div className="flex justify-between items-end mt-auto">
-            <div className="flex items-center space-x-2">
-              <span className="text-2xl font-bold text-primary">₹{course.price}</span>
-              {course.originalPrice && (
-                <span className="text-sm text-gray-500 line-through">₹{course.originalPrice}</span>
-              )}
-            </div>
+          {/* CTA Button */}
+          <div className="flex justify-center mt-auto">
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Button 
                 size="sm" 

@@ -19,8 +19,8 @@ export function Course1Page({ onNavigate }: Course1PageProps) {
     // instructor: 'Mr. Kunal Sharma',
     duration: '7 days',
     level: 'Beginner' as const,
-    price: 3999,
-    originalPrice: 4999,
+    // price: 3999,
+    // originalPrice: 4999,
     image: 'https://github.com/STEMway/website/blob/main/1.png?raw=true',
     category: 'Electronics',
     rating: 4.8,
@@ -227,9 +227,9 @@ export function Course1Page({ onNavigate }: Course1PageProps) {
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <div>
-                      <p className="text-sm text-gray-600 mb-1">Course Fee</p>
+                      {/* <p className="text-sm text-gray-600 mb-1">Course Fee</p> */}
                       <div className="flex items-center space-x-3">
-                        <span className="text-3xl font-bold text-primary">₹{course.price}</span>
+                        {/* <span className="text-3xl font-bold text-primary">₹{course.price}</span> */}
                         {course.originalPrice && (
                           <span className="text-lg text-gray-500 line-through">₹{course.originalPrice}</span>
                         )}

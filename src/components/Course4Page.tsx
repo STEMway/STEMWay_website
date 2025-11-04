@@ -19,8 +19,8 @@ export function Course4Page({ onNavigate }: Course4PageProps) {
     // instructor: 'Mr. Kritik Bhatia',
     duration: '7 days',
     level: 'Intermediate' as const,
-    price: 6999,
-    originalPrice: 8999,
+    // price: 6999,
+    // originalPrice: 8999,
     image: 'https://github.com/STEMway/website/blob/main/3.png?raw=true',
     category: 'Drone Technology',
     rating: 4.8,
@@ -237,9 +237,9 @@ export function Course4Page({ onNavigate }: Course4PageProps) {
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <div>
-                      <p className="text-sm text-gray-600 mb-1">Course Fee</p>
+                      {/* <p className="text-sm text-gray-600 mb-1">Course Fee</p> */}
                       <div className="flex items-center space-x-3">
-                        <span className="text-3xl font-bold text-primary">₹{course.price}</span>
+                        {/* <span className="text-3xl font-bold text-primary">₹{course.price}</span> */}
                         {course.originalPrice && (
                           <span className="text-lg text-gray-500 line-through">₹{course.originalPrice}</span>
                         )}

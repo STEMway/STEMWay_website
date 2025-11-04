@@ -19,7 +19,7 @@ export function Course2Page({ onNavigate }: Course2PageProps) {
     // instructor: 'Mr. Kritik Bhatia',
     duration: '7 days',
     level: 'Beginner' as const,
-    price: 4499,
+    // price: 4499,
     image: 'https://github.com/STEMway/website/blob/main/2.png?raw=true',
     category: 'Engineering',
     rating: 4.7,
@@ -223,9 +223,9 @@ export function Course2Page({ onNavigate }: Course2PageProps) {
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between mb-4">
                     <div>
-                      <p className="text-sm text-gray-600 mb-1">Course Fee</p>
+                      {/* <p className="text-sm text-gray-600 mb-1">Course Fee</p> */}
                       <div className="flex items-center space-x-3">
-                        <span className="text-3xl font-bold text-primary">₹{course.price}</span>
+                        {/* <span className="text-3xl font-bold text-primary">₹{course.price}</span> */}
                       </div>
                     </div>
                   </div>
