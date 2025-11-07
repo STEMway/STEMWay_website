@@ -393,7 +393,7 @@ const handleSubmit = async (e: React.FormEvent) => {
                     >
                       {isSubmitting ? 'Submitting...' : 'Submit Enrollment'}
                     </Button>
-                    <Button 
+                    {/* <Button 
                       type="button"
                       size="lg"
                       variant="outline"
@@ -402,7 +402,7 @@ const handleSubmit = async (e: React.FormEvent) => {
                     >
                       <CreditCard className="w-5 h-5 mr-2" />
                       Make Payment
-                    </Button>
+                    </Button> */}
                   </div>
                 </form>
               )}

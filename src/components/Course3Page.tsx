@@ -20,7 +20,7 @@ export function Course3Page({ onNavigate }: Course3PageProps) {
     duration: '7 days',
     level: 'Beginner' as const,
     // price: 5999,
-    image: 'https://github.com/STEMway/website/blob/main/4.png?raw=true',
+    image: 'assets/Python.png',
     category: 'Programming',
     rating: 4.9,
     students: 3120,

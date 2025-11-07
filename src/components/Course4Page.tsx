@@ -21,7 +21,7 @@ export function Course4Page({ onNavigate }: Course4PageProps) {
     level: 'Intermediate' as const,
     // price: 6999,
     // originalPrice: 8999,
-    image: 'https://github.com/STEMway/website/blob/main/3.png?raw=true',
+    image: 'assets/BYOD.png',
     category: 'Drone Technology',
     rating: 4.8,
     students: 6,

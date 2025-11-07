@@ -21,7 +21,7 @@ export function Course1Page({ onNavigate }: Course1PageProps) {
     level: 'Beginner' as const,
     // price: 3999,
     // originalPrice: 4999,
-    image: 'https://github.com/STEMway/website/blob/main/1.png?raw=true',
+    image: 'assets/Circuit.png',
     category: 'Electronics',
     rating: 4.8,
     students: 8,

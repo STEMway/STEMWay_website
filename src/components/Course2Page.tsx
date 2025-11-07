@@ -20,7 +20,7 @@ export function Course2Page({ onNavigate }: Course2PageProps) {
     duration: '7 days',
     level: 'Beginner' as const,
     // price: 4499,
-    image: 'https://github.com/STEMway/website/blob/main/2.png?raw=true',
+    image: 'assets/launchpad.png',
     category: 'Engineering',
     rating: 4.7,
     students: 10,
